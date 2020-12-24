@@ -1,3 +1,3 @@
 Welcome to the site-clones wiki!
 
-* [twitter-clone](/twitter-clone)
+* [twitter-clone](/nathanesau/site-clones/wiki/twitter-clone)
