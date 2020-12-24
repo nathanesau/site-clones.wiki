@@ -1,3 +1,4 @@
 design:
 
-file:///home/esna0001/twitter-clone/docs/nginx-flask-sqlite-elasticsearch.png
+![nginx-flask-sqlite-elasticsearch](https://user-images.githubusercontent.com/4649987/103103310-347be580-45ee-11eb-9a33-44b7bbfb1bdb.png)
+
